@@ -16,3 +16,5 @@ kernel/kernel
 user/usys.S
 .gdbinit
 runtime-stride.png
+START_HERE.md
+.vscode/settings.json
