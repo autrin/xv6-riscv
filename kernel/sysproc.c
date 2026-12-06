@@ -96,9 +96,14 @@ sys_uptime(void)
 uint64
 sys_stride(void)
 {
-  int n;
-  argint(0, &n); // get the stride value from the user space
-  return stride(myproc()->pid, n); // set the stride value for the current process
+  int pid;
+  int stride_value;
+  argint(0, &pid);
+  argint(1, &stride_value);
+  if (stride_value <= 0) {
+    return -1;
+  }
+  return stride(pid, stride_value);
 }
 
 // Get the runtime of the process
