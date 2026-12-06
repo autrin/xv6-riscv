@@ -81,7 +81,6 @@ usertrap(void)
   // printf("which_dev: %d\n\n", which_dev);
   // give up the CPU if this is a timer interrupt.
   // printf("The value of which_dev: %d\n", which_dev);
-  which_dev = 2;
   if(which_dev == 2){
     // printf("Entering which_dev == 2 if in usertrap for process %d\n", p->pid); // TODO: comment out
     // if(!p->lock.locked)
