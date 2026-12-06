@@ -289,7 +289,7 @@ stride(int pid, int stride_value)
             return 0;
         }
     }
-    printf("Process with pid %d not found in stride()\n", pid); // TODO: comment out
+    printf("Process with pid %d not found in stride()\n", pid);
     return -1; // Return -1 if process is not found
 }
 
